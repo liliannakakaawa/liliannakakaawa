@@ -18,11 +18,11 @@ I am a Biological Sciences researcher interested in applying computational appro
 
 ## 🧪 Research Projects
 
-### 1. Computational Drug Discovery – *Brassica carinata* - Completed project
+### 1. Computational Drug Discovery - *Brassica carinata* - Completed project
 
 Investigating phytochemicals identified from *Brassica carinata* microgreens against human HMG-CoA reductase using molecular docking, biological activity prediction, ADME and toxicity assessment.
 
-### 2. Iris flower classification – Python and machine learning (training project).
+### 2. Iris flower classification - Python and machine learning (training project).
 
 Developed during my Python and machine-learning training with Africa Agility, this project involved building an interactive application to classify Iris flower species using machine learning.The application uses a Random Forest classification algorithm to predict one of three Iris species: Setosa, Versicolor or Virginica, based on four flower measurements:
 Sepal length, Sepal width, Petal length and Petal width.
@@ -40,7 +40,7 @@ Skills demonstrated: Data handling, machine learning classification, predictive 
 
 Project repository: View the Iris classification project
 
-### 3. Cancer Bioinformatics – TCGA-COAD - Ongoing project
+### 3. Cancer Bioinformatics - TCGA-COAD - Ongoing project
 
 Developing a bulk RNA-seq analysis project comparing colorectal cancer and normal tissue using publicly available TCGA data.
 

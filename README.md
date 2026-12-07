@@ -40,7 +40,7 @@ Skills demonstrated: Data handling, machine learning classification, predictive 
 
 Project repository: View the Iris classification project
 
-### 3. Cancer Bioinformatics - TCGA-COAD - Ongoing project
+### 3. Cancer Bioinformatics - TCGA-COAD - Completed 
 
 Developing a bulk RNA-seq analysis project comparing colorectal cancer and normal tissue using publicly available TCGA data.
 
